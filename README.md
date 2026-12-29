@@ -2,7 +2,7 @@
 
 **Principal Solution Architect · Enterprise Integration · Applied AI for Architecture & Engineering**
 
-[Русская версия](README.ru.md) · [Architecture portfolio](https://nesmachnydn.github.io/) · [LinkedIn](https://www.linkedin.com/in/dmitry-nesmachniy/)
+[Русская версия](README.ru.md) · [Architecture portfolio](https://nesmachniy.ru/en/) · [LinkedIn](https://www.linkedin.com/in/dmitry-nesmachniy/)
 
 I design implementable enterprise and solution architectures for complex corporate systems, connecting architecture governance with engineering delivery — from target-state design and integration boundaries to technology decisions, migration and implementation review. I apply generative AI and coding agents to information and requirements analysis, decision preparation and review, documentation, code review and bounded engineering work, with explicit task constraints, independent validation and human accountability for the result.
 
@@ -121,7 +121,7 @@ Personal operational system on GitHub infrastructure for controlled career-searc
 ![Live demo on request](https://img.shields.io/badge/Live%20demo%20on%20request-8250df?style=flat-square)
 ![Personal operational system](https://img.shields.io/badge/Personal%20operational%20system-6e7781?style=flat-square)
 
-[Architecture portfolio](https://nesmachnydn.github.io/)
+[Architecture portfolio](https://nesmachniy.ru/en/)
 
 </td>
 </tr>
