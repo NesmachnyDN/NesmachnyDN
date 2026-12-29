@@ -128,19 +128,19 @@ Personal operational system on GitHub infrastructure for controlled career-searc
 <tr>
 <td width="50%" valign="top">
 
-### [Obsidian Knowledge Search (OKS)](https://github.com/NesmachnyDN/obsidian-knowledge-search)
+### [Obsidian Knowledge Platform (OKP)](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
 
-Public pre-alpha project for local-first knowledge search in Obsidian notes and technical documents. No installable plugin is available yet.
+Public pre-alpha local-first knowledge platform for Obsidian, unifying document ingestion, evidence-grounded review and retrieval. The independent Knowledge Metamodel (KMM) supplies optional semantic profiles. No public installable release yet.
 
 **Demonstrates**
-- Standalone-first plugin architecture and boundaries for optional advanced backends
+- Unified local architecture for ingestion, indexing and retrieval without a mandatory server stack
 - Traceable source evidence, document metadata and index freshness
 - Spec-driven delivery, ADRs and reproducible synthetic benchmarks
 
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Independent portfolio project](https://img.shields.io/badge/Independent%20portfolio%20project-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/obsidian-knowledge-search)
+[Repository](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
 
 </td>
 <td width="50%" valign="top"></td>
