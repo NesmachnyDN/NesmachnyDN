@@ -30,7 +30,7 @@ Legacy integration migration from baseline through transition to target architec
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Sanitized real-world case](https://img.shields.io/badge/Sanitized%20real--world%20case-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/enterprise-integration-migration-case)
+[Architecture case study](https://nesmachniy.ru/en/cases/enterprise-integration-modernization/) · [Repository](https://github.com/NesmachnyDN/enterprise-integration-migration-case)
 
 </td>
 <td width="50%" valign="top">
@@ -47,7 +47,7 @@ End-to-end enterprise architecture transformation developed with TOGAF 10 concep
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Independent course project](https://img.shields.io/badge/Independent%20course%20project-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/cloud-development-platform-architecture)
+[Architecture case study](https://nesmachniy.ru/en/cases/enterprise-architecture-development-platform/) · [Repository](https://github.com/NesmachnyDN/cloud-development-platform-architecture)
 
 </td>
 </tr>
@@ -67,7 +67,7 @@ Architecture review for a distributed enterprise platform with governed autonomy
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Sanitized real-world case](https://img.shields.io/badge/Sanitized%20real--world%20case-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/federated-platform-architecture-review)
+[Architecture case study](https://nesmachniy.ru/en/cases/federated-platform-architecture-review/) · [Repository](https://github.com/NesmachnyDN/federated-platform-architecture-review)
 
 </td>
 <td width="50%" valign="top">
@@ -84,7 +84,7 @@ Vendor-neutral architecture trade-study framework for selecting enterprise IT so
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Practice-derived synthetic case](https://img.shields.io/badge/Practice--derived%20synthetic%20case-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/it-solution-selection-framework)
+[Architecture case study](https://nesmachniy.ru/en/cases/it-solution-selection-trade-study/) · [Repository](https://github.com/NesmachnyDN/it-solution-selection-framework)
 
 </td>
 </tr>
@@ -104,7 +104,7 @@ Centralized access-management architecture separating the IAM control plane from
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Sanitized real-world case](https://img.shields.io/badge/Sanitized%20real--world%20case-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/enterprise-platform-iam-integration-case)
+[Architecture case study](https://nesmachniy.ru/en/cases/enterprise-iam-integration-architecture/) · [Repository](https://github.com/NesmachnyDN/enterprise-platform-iam-integration-case)
 
 </td>
 <td width="50%" valign="top">
@@ -121,7 +121,7 @@ Personal operational system on GitHub infrastructure for controlled career-searc
 ![Live demo on request](https://img.shields.io/badge/Live%20demo%20on%20request-8250df?style=flat-square)
 ![Personal operational system](https://img.shields.io/badge/Personal%20operational%20system-6e7781?style=flat-square)
 
-[Architecture portfolio](https://nesmachniy.ru/en/)
+[Architecture case study](https://nesmachniy.ru/en/cases/career-operations-workflow-architecture/)
 
 </td>
 </tr>
@@ -140,7 +140,7 @@ Public pre-alpha local-first knowledge platform for Obsidian, unifying document 
 ![Public artifact](https://img.shields.io/badge/Public%20artifact-2da44e?style=flat-square)
 ![Independent portfolio project](https://img.shields.io/badge/Independent%20portfolio%20project-6e7781?style=flat-square)
 
-[Repository](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
+[Architecture case study](https://nesmachniy.ru/en/cases/local-first-knowledge-platform-search-architecture/) · [Repository](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
 
 </td>
 <td width="50%" valign="top"></td>
@@ -151,11 +151,12 @@ Public pre-alpha local-first knowledge platform for Obsidian, unifying document 
 
 | Project | Focus | Evidence |
 |---|---|---|
-| **[Portable Secure Exchange Client](https://github.com/NesmachnyDN/portable-secure-exchange-client)** | Cross-platform client for controlled file exchange: integrity verification, detached-signature abstraction, local audit and self-contained packaging. | Runnable public implementation · Practice-derived synthetic case |
-| **[Offline Worklog Bridge](https://github.com/NesmachnyDN/offline-worklog-bridge)** | Offline-first integration bridge: store-and-forward synchronization, canonical model, reconciliation and idempotent publishing. | Runnable public implementation · Practice-derived synthetic case |
-| **[AI-Assisted Engineering Template](https://github.com/NesmachnyDN/ai-assisted-engineering-template)** | Repository-governed software-development workflow with coding agents, bounded PRs, versioned prompts, validation and independent review. | Public artifact · Independent portfolio project |
-| **[SILA Union Development Toolkit](https://github.com/NesmachnyDN/sila-union-development-toolkit)** | Vendor-neutral Java tooling for architecture-repository automation, glossary import, synthetic repository stubs and reporting. | Runnable public implementation · Practice-derived synthetic case |
-| **[Local Microservice Dev Stack](https://github.com/NesmachnyDN/local-microservice-dev-stack)** | Reproducible local infrastructure for microservice development with PostgreSQL, Kafka and Apache Artemis. | Runnable public implementation · Practice-derived synthetic case |
+| **[Grounded AI Policy Assistant](https://github.com/NesmachnyDN/cps-hackathon-summary)** · [Architecture case study](https://nesmachniy.ru/en/cases/grounded-ai-enterprise-policy-assistant/) | Time-boxed hackathon prototype: source-grounded answers, local data protection and document tone analysis. | Runnable public implementation · Hackathon project |
+| **[Portable Secure Exchange Client](https://github.com/NesmachnyDN/portable-secure-exchange-client)** · [Architecture case study](https://nesmachniy.ru/en/cases/portable-secure-file-exchange-architecture/) | Cross-platform client for controlled file exchange: integrity verification, detached-signature abstraction, local audit and self-contained packaging. | Runnable public implementation · Practice-derived synthetic case |
+| **[Offline Worklog Bridge](https://github.com/NesmachnyDN/offline-worklog-bridge)** · [Architecture case study](https://nesmachniy.ru/en/cases/offline-first-integration-store-and-forward/) | Offline-first integration bridge: store-and-forward synchronization, canonical model, reconciliation and idempotent publishing. | Runnable public implementation · Practice-derived synthetic case |
+| **[AI-Assisted Engineering Template](https://github.com/NesmachnyDN/ai-assisted-engineering-template)** · [Architecture case study](https://nesmachniy.ru/en/cases/ai-assisted-engineering-architecture-governance/) | Repository-governed software-development workflow with coding agents, bounded PRs, versioned prompts, validation and independent review. | Public artifact · Independent portfolio project |
+| **[SILA Union Development Toolkit](https://github.com/NesmachnyDN/sila-union-development-toolkit)** · [Architecture case study](https://nesmachniy.ru/en/cases/enterprise-architecture-repository-automation/) | Vendor-neutral Java tooling for architecture-repository automation, glossary import, synthetic repository stubs and reporting. | Runnable public implementation · Practice-derived synthetic case |
+| **[Local Microservice Dev Stack](https://github.com/NesmachnyDN/local-microservice-dev-stack)** · [Architecture case study](https://nesmachniy.ru/en/cases/local-microservice-development-platform/) | Reproducible local infrastructure for microservice development with PostgreSQL, Kafka and Apache Artemis. | Runnable public implementation · Practice-derived synthetic case |
 
 ## Architecture capabilities
 
@@ -170,7 +171,7 @@ Public pre-alpha local-first knowledge platform for Obsidian, unifying document 
 The portfolio separates **what can be inspected or demonstrated** from **where a case comes from**.
 
 **Demonstrability:** Live demo on request · Runnable public implementation · Public artifact  
-**Provenance:** Sanitized real-world case · Practice-derived synthetic case · Independent portfolio/course project · Personal operational system
+**Provenance:** Sanitized real-world case · Practice-derived synthetic case · Independent portfolio/course project · Hackathon project · Personal operational system
 
 Public repositories contain publication-safe artifacts. Confidential enterprise work is represented only through independently authored, sanitized material; production career data remains private.
 
