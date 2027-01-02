@@ -30,7 +30,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Анонимизированный реальный кейс](https://img.shields.io/badge/Анонимизированный%20реальный%20кейс-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/enterprise-integration-migration-case)
+[Архитектурный кейс](https://nesmachniy.ru/cases/enterprise-integration-modernization/) · [Репозиторий](https://github.com/NesmachnyDN/enterprise-integration-migration-case)
 
 </td>
 <td width="50%" valign="top">
@@ -47,7 +47,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Самостоятельный учебный проект](https://img.shields.io/badge/Самостоятельный%20учебный%20проект-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/cloud-development-platform-architecture)
+[Архитектурный кейс](https://nesmachniy.ru/cases/enterprise-architecture-development-platform/) · [Репозиторий](https://github.com/NesmachnyDN/cloud-development-platform-architecture)
 
 </td>
 </tr>
@@ -67,7 +67,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Анонимизированный реальный кейс](https://img.shields.io/badge/Анонимизированный%20реальный%20кейс-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/federated-platform-architecture-review)
+[Архитектурный кейс](https://nesmachniy.ru/cases/federated-platform-architecture-review/) · [Репозиторий](https://github.com/NesmachnyDN/federated-platform-architecture-review)
 
 </td>
 <td width="50%" valign="top">
@@ -84,7 +84,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Синтетический кейс на основе практики](https://img.shields.io/badge/Синтетический%20кейс%20на%20основе%20практики-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/it-solution-selection-framework)
+[Архитектурный кейс](https://nesmachniy.ru/cases/it-solution-selection-trade-study/) · [Репозиторий](https://github.com/NesmachnyDN/it-solution-selection-framework)
 
 </td>
 </tr>
@@ -104,7 +104,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Анонимизированный реальный кейс](https://img.shields.io/badge/Анонимизированный%20реальный%20кейс-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/enterprise-platform-iam-integration-case)
+[Архитектурный кейс](https://nesmachniy.ru/cases/enterprise-iam-integration-architecture/) · [Репозиторий](https://github.com/NesmachnyDN/enterprise-platform-iam-integration-case)
 
 </td>
 <td width="50%" valign="top">
@@ -121,7 +121,7 @@
 ![Демонстрация вживую](https://img.shields.io/badge/Демонстрация%20вживую-8250df?style=flat-square)
 ![Личная операционная система](https://img.shields.io/badge/Личная%20операционная%20система-6e7781?style=flat-square)
 
-[Архитектурное портфолио](https://nesmachniy.ru/)
+[Архитектурный кейс](https://nesmachniy.ru/cases/career-operations-workflow-architecture/)
 
 </td>
 </tr>
@@ -140,7 +140,7 @@
 ![Публичный артефакт](https://img.shields.io/badge/Публичный%20артефакт-2da44e?style=flat-square)
 ![Самостоятельный проект для портфолио](https://img.shields.io/badge/Самостоятельный%20проект%20для%20портфолио-6e7781?style=flat-square)
 
-[Репозиторий](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
+[Архитектурный кейс](https://nesmachniy.ru/cases/local-first-knowledge-platform-search-architecture/) · [Репозиторий](https://github.com/NesmachnyDN/obsidian-knowledge-platform)
 
 </td>
 <td width="50%" valign="top"></td>
@@ -151,11 +151,12 @@
 
 | Проект | Фокус | Доказательность |
 |---|---|---|
-| **[Portable Secure Exchange Client](https://github.com/NesmachnyDN/portable-secure-exchange-client)** | Кроссплатформенный клиент контролируемого файлового обмена: проверка целостности, абстракция откреплённой подписи, локальный аудит и автономная упаковка. | Работающая публичная реализация · Синтетический кейс на основе практики |
-| **[Offline Worklog Bridge](https://github.com/NesmachnyDN/offline-worklog-bridge)** | Offline-first интеграционный мост: store-and-forward, каноническая модель, reconciliation и идемпотентная публикация. | Работающая публичная реализация · Синтетический кейс на основе практики |
-| **[AI-Assisted Engineering Template](https://github.com/NesmachnyDN/ai-assisted-engineering-template)** | Управляемый репозиторием процесс разработки с coding agents, bounded PR, версионируемыми промптами, валидацией и независимым ревью. | Публичный артефакт · Самостоятельный проект для портфолио |
-| **[SILA Union Development Toolkit](https://github.com/NesmachnyDN/sila-union-development-toolkit)** | Вендор-независимые Java-инструменты для автоматизации архитектурного репозитория, импорта глоссария, синтетических заглушек и отчётности. | Работающая публичная реализация · Синтетический кейс на основе практики |
-| **[Local Microservice Dev Stack](https://github.com/NesmachnyDN/local-microservice-dev-stack)** | Воспроизводимая локальная инфраструктура разработки микросервисов с PostgreSQL, Kafka и Apache Artemis. | Работающая публичная реализация · Синтетический кейс на основе практики |
+| **[Проверяемый AI-помощник по регламентам](https://github.com/NesmachnyDN/cps-hackathon-summary)** · [Архитектурный кейс](https://nesmachniy.ru/cases/grounded-ai-enterprise-policy-assistant/) | Хакатонный прототип: проверяемые ответы по источникам, локальная защита данных и карта тона документа. | Работающая публичная реализация · Хакатонный проект |
+| **[Portable Secure Exchange Client](https://github.com/NesmachnyDN/portable-secure-exchange-client)** · [Архитектурный кейс](https://nesmachniy.ru/cases/portable-secure-file-exchange-architecture/) | Кроссплатформенный клиент контролируемого файлового обмена: проверка целостности, абстракция откреплённой подписи, локальный аудит и автономная упаковка. | Работающая публичная реализация · Синтетический кейс на основе практики |
+| **[Offline Worklog Bridge](https://github.com/NesmachnyDN/offline-worklog-bridge)** · [Архитектурный кейс](https://nesmachniy.ru/cases/offline-first-integration-store-and-forward/) | Offline-first интеграционный мост: store-and-forward, каноническая модель, reconciliation и идемпотентная публикация. | Работающая публичная реализация · Синтетический кейс на основе практики |
+| **[AI-Assisted Engineering Template](https://github.com/NesmachnyDN/ai-assisted-engineering-template)** · [Архитектурный кейс](https://nesmachniy.ru/cases/ai-assisted-engineering-architecture-governance/) | Управляемый репозиторием процесс разработки с coding agents, bounded PR, версионируемыми промптами, валидацией и независимым ревью. | Публичный артефакт · Самостоятельный проект для портфолио |
+| **[SILA Union Development Toolkit](https://github.com/NesmachnyDN/sila-union-development-toolkit)** · [Архитектурный кейс](https://nesmachniy.ru/cases/enterprise-architecture-repository-automation/) | Вендор-независимые Java-инструменты для автоматизации архитектурного репозитория, импорта глоссария, синтетических заглушек и отчётности. | Работающая публичная реализация · Синтетический кейс на основе практики |
+| **[Local Microservice Dev Stack](https://github.com/NesmachnyDN/local-microservice-dev-stack)** · [Архитектурный кейс](https://nesmachniy.ru/cases/local-microservice-development-platform/) | Воспроизводимая локальная инфраструктура разработки микросервисов с PostgreSQL, Kafka и Apache Artemis. | Работающая публичная реализация · Синтетический кейс на основе практики |
 
 ## Архитектурные компетенции
 
